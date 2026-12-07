@@ -1,0 +1,17 @@
+commit f77cf07f97b667970411e3c51722db3bda4e85d3
+Author: VicentRoig <vicentroig99@gmail.com>
+Date:   Mon Dec 7 17:01:44 2026 +0100
+
+    added gitignore
+
+commit 233b087b1ec5e34e044ca2fb5b135840cd7114a4
+Author: VicentRoig <vicentroig99@gmail.com>
+Date:   Mon Dec 7 16:55:48 2026 +0100
+
+    added two files
+
+commit de8c55fe3e6703ff6b3c2e367467ebef2071eafb
+Author: VicentRoig <vicentroig99@gmail.com>
+Date:   Mon Dec 7 16:51:07 2026 +0100
+
+    added readme.txt
